@@ -36,6 +36,7 @@ button{cursor:pointer}button:active{transform:scale(.985)}
 mark{background:none;color:inherit;border-bottom:3px solid var(--obol)}
 .pop{animation:pop .25s ease-out}@keyframes pop{from{opacity:0;transform:translateY(8px)}}
 @media(prefers-reduced-motion:reduce){.pop{animation:none}button:active{transform:none}}
+.intro{text-align:left;font-size:.95rem;line-height:1.5;margin:1em 0}.intro p{margin:.5em 0}
 .line{margin:0 0 14px;line-height:1.75}.line b{font-size:.75rem;color:var(--mu);margin-right:6px}
 .w{cursor:pointer;border-radius:4px}.w.x{border-bottom:1px dotted var(--mu)}.w.on{background:var(--obol);color:#1c1704}
 #sheet{position:fixed;left:0;right:0;bottom:0;max-width:560px;margin:auto;background:var(--card);border-top:4px solid var(--obol);border-radius:18px 18px 0 0;padding:12px 16px;box-shadow:0 -6px 24px #0003}
@@ -56,6 +57,7 @@ function home(){
  const due=Object.keys(P).filter(i=>P[i][1]<=day()).map(Number),known=Object.keys(P).filter(i=>i<N&&P[i][0]>=4).length;
  const keys=Object.keys(P).map(Number),seen=keys.filter(i=>i<N).length,extra=keys.length-seen;
  el(`<header><h1>Léxico de Luciano</h1><span class="g" lang="grc">Λουκιανοῦ διάλογοι</span>
+ <div class="intro"><p><strong>La obra.</strong> Luciano de Samósata, escritor del siglo II, satiriza en estos diálogos breves a dioses, héroes, ricos y filósofos.</p><p><strong>La edición.</strong> W. H. D. Rouse, <cite>Lucian’s Dialogues prepared for schools</cite> (Oxford, Clarendon Press, 1909). Es un texto escolar: omite pasajes, ajusta la sintaxis al ático y a veces simplifica palabras raras o poéticas.</p><p><strong>Esta página.</strong> Sirve para aprender el vocabulario con repasos espaciados, leer los 51 diálogos tocando cada palabra para ver su significado, practicar las formas y contestar preguntas en griego.</p></div>
  <div class="mosaic" role="img" aria-label="${seen} palabras vistas y ${known} asentadas de ${N}">${W.slice(0,N).map((_,i)=>`<i class="${P[i]?(P[i][0]>=4?'k':'l'):''}"></i>`).join('')}</div>
  <div class="key"><span><b></b>En estudio: ${seen-known}</span><span><b class="k"></b>Asentadas: ${known}</span><span>De ${N} frecuentes${extra?` y ${extra} de lectura`:''}</span></div></header>
  <button id="r" class="main" ${due.length?'':'disabled'}>${due.length?`Repaso de hoy (${due.length})`:'Hoy no hay repaso pendiente'}</button>
