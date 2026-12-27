@@ -1,6 +1,6 @@
 # Lucianus
 
-Entrenador de vocabulario griego para los Diálogos de Luciano: 634 palabras con repetición espaciada, frases de ejemplo y traducción. Es una sola página (`public/index.html`), sin dependencias; el progreso se guarda en el navegador de cada alumno.
+Para leer los 51 Diálogos de Luciano de la edición de Rouse: vocabulario con repetición espaciada (634 palabras frecuentes, más las de lectura que se añadan), lectura con glosa al tocar cada palabra, ejercicios de formas y preguntas en griego autocorregidas. Funciona sin conexión una vez abierto, sin dependencias externas; el progreso se guarda en el navegador de cada alumno. Lo dudoso está en `REVISAR.md`.
 
 ## Fuentes y licencias
 
