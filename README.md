@@ -13,4 +13,4 @@ Las glosas y traducciones no están revisadas.
 
 ## Traducción latina
 
-`public/lat/` contiene recortes de la columna latina de una edición escolar antigua grecolatina de los diálogos, digitalizada por Google Books (https://books.google.es/books?id=S_xmAAAAcAAJ), para uso no comercial. Faltan los diálogos de Faetonte y de los Dioscuros, que no están en ese ejemplar.
+`public/lat/` contiene recortes de la columna latina de *Luciani Samosatensis Dialogi coelestes, marini & inferni, Graece & Latine editi in usum puerorum* (Basilea, Nicolaus Bryling, 1550), digitalizada por Google Books (https://books.google.es/books?id=S_xmAAAAcAAJ), para uso no comercial. Faltan los diálogos de Faetonte y de los Dioscuros, que no están en ese ejemplar.
