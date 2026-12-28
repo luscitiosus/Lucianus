@@ -10,3 +10,7 @@ Para leer los 51 Diálogos de Luciano de la edición de Rouse: vocabulario con r
 - Programa: Hadrianus Muratellensis me fecit · CC BY-NC-SA 4.0.
 
 Las glosas y traducciones no están revisadas.
+
+## Traducción latina
+
+`public/lat/` contiene recortes de la columna latina de una edición escolar antigua grecolatina de los diálogos, digitalizada por Google Books (https://books.google.es/books?id=S_xmAAAAcAAJ), para uso no comercial. Faltan los diálogos de Faetonte y de los Dioscuros, que no están en ese ejemplar.
